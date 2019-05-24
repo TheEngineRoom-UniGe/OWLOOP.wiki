@@ -1,5 +1,5 @@
 In this wiki we present:
-1. [The overall structure of the project and its JavaDoc](https://github.com/EmaroLab/owloop/wiki/1.-OWLOOP:-Project-Structure-&-JavaDoc).
+1. [The overall structure of the OWLOOP project and its JavaDoc](https://github.com/EmaroLab/owloop/wiki/1.-OWLOOP:-Project-Structure-&-JavaDoc).
 2. [The idea of a Descriptor, the types of descriptors and the possible expressions that each type can implement (and thus deal with)](https://github.com/EmaroLab/owloop/wiki/2.-The-OWLOOP-Descriptor).
 3. [Examples to show how to construct a simple descriptor or a compound descriptor (of a particular type)](https://github.com/EmaroLab/owloop/wiki/3.-Example:-Simple-vs-Compound-Descriptor).
 4. [An example that shows how to add axioms to an ontology, using descriptors](https://github.com/EmaroLab/owloop/wiki/4.-Example:-Adding-Axioms-to-an-Ontology).
