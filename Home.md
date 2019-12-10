@@ -29,6 +29,6 @@ Code examples that show how to:
 
 Notes for OWLOOP developers:
 
-7. Issues to resolve in OWLOOP.
+7. [Issues](https://github.com/EmaroLab/owloop/wiki/7.-Issues-to-be-resolved) to be resolved in OWLOOP.
 
-8. ToDo list.
+8. [ToDo](https://github.com/EmaroLab/owloop/wiki/8.-ToDo-list) list.
