@@ -13,7 +13,7 @@ OWLOOP API project.
     
     2.4. [Preconstructed Descriptors](https://github.com/EmaroLab/owloop/wiki/2.4.-Preconstructed-Descriptors) provided by OWLOOP.
 
-   Code examples that show how to: 
+  Code examples that show how to: 
 
 3. [Construct](https://github.com/EmaroLab/owloop/wiki/3.-Example:-Constructing-a-Descriptor) a type of descriptor.
 
