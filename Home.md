@@ -4,6 +4,7 @@
 OWLOOP API project.
 
 2. What is a [Descriptor](https://github.com/EmaroLab/owloop/wiki/2.-What-is-a-Descriptor%3F) in OWLOOP?
+
     2.1. [Types](https://github.com/EmaroLab/owloop/wiki/2.1.-Types-of-Descriptors) of 
     descriptors.
     2.2. [Expressions](https://github.com/EmaroLab/owloop/wiki/2.2.-Possible-Expressions-for-each-Type-of-Descriptor) that can 
