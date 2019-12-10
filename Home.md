@@ -7,9 +7,12 @@ OWLOOP API project.
 
     2.1. [Types](https://github.com/EmaroLab/owloop/wiki/2.1.-Types-of-Descriptors) of 
     descriptors.
+
     2.2. [Expressions](https://github.com/EmaroLab/owloop/wiki/2.2.-Possible-Expressions-for-each-Type-of-Descriptor) that can 
+
     be implemented for each type of descriptor. 
     2.3. [Methods](https://github.com/EmaroLab/owloop/wiki/2.3.-Methods-of-a-Descriptor-object) of a descriptor.
+    
     2.4. [Preconstructed Descriptors](https://github.com/EmaroLab/owloop/wiki/2.4.-Preconstructed-Descriptors) provided by 
     OWLOOP.
 
